@@ -1,0 +1,29 @@
+{
+	"folders": [
+		{
+			"path": "001-user-registration"
+		},
+		{
+			"path": "002-user-login"
+		},
+		{
+			"path": "003-nickname-update"
+		},
+		{
+			"path": "004-chat-room-list"
+		},
+		{
+			"path": "005-chat-room-creation"
+		},
+		{
+			"path": "006-chat-room-join"
+		},
+		{
+			"path": "007-message-sending"
+		},
+		{
+			"path": "008-user-logout"
+		}
+	],
+	"settings": {}
+}
